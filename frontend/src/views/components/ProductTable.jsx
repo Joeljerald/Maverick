@@ -1,5 +1,6 @@
 import React from 'react';
 import { Pencil, X, ArrowUpDown, ArrowUp, ArrowDown } from 'lucide-react';
+import { resolveAssetUrl } from '../../services/api';
 
 export default function ProductTable({
   products,
@@ -175,7 +176,7 @@ export default function ProductTable({
                     <td>
                       {thumb ? (
                         <img
-                          src={thumb}
+                          src={resolveAssetUrl(thumb)}
                           alt={item.productName}
                           className="product-thumb"
                         />

@@ -1,5 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { Paperclip, Plus, Minus, X } from 'lucide-react';
+import { resolveAssetUrl } from '../../services/api';
 
 export default function AddImagesAccordion({
   images = [],
@@ -44,7 +45,7 @@ export default function AddImagesAccordion({
 
               {imgUrl ? (
                 <>
-                  <img src={imgUrl} alt={`Variant slot ${slotIdx + 1}`} />
+                  <img src={resolveAssetUrl(imgUrl)} alt={`Variant slot ${slotIdx + 1}`} />
                   <button
                     type="button"
                     className="image-remove-btn"
